@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-52 -52 104 104">
+<defs>
+<symbol id="a-plate" viewBox="-52 -52 104 104">
+<path fill-rule="evenodd" d="M-52 0a52 52 0 1 0 104 0a52 52 0 1 0-104 0ZM-28 0a28 28 0 1 0 56 0a28 28 0 1 0-56 0Z"/>
+<circle r="23.5" fill="#0B0B0C"/>
+<rect x="-18" y="-6" width="36" height="12" fill="#C6FF00"/>
+</symbol>
+</defs>
+<use href="#a-plate" x="-52" y="-52" width="104" height="104" fill="#F5F5F2"/>
+</svg>
