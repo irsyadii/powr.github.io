@@ -1,0 +1,26 @@
+# Cloudflare Pages header rules. GitHub Pages ignores this file; the CSP is also set
+# by a <meta http-equiv> in index.html so it applies on any static host.
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'sha256-PGG9QVCqIqP4J9t7CwaOjjUm7cIc4IANVu3oNH4vlsc='; script-src 'self'; connect-src 'self'; font-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/sw.js
+  Cache-Control: no-cache
+
+/
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache
+
+/manifest.webmanifest
+  Cache-Control: no-cache
+  Content-Type: application/manifest+json
+
+/scripts/*
+  X-Robots-Tag: noindex
+
+/tests/*
+  X-Robots-Tag: noindex

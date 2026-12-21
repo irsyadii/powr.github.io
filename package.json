@@ -1,0 +1,16 @@
+{
+  "name": "powr",
+  "private": true,
+  "version": "1.0.0",
+  "description": "POWR: offline-first workout log (PWA). No build step; the repo root is the deployable.",
+  "type": "module",
+  "scripts": {
+    "stamp": "node scripts/stamp.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "node --test tests/e2e/*.e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
